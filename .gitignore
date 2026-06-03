@@ -1,0 +1,16 @@
+# IDE
+.idea/
+
+# PHP / Composer
+/vendor/
+composer.phar
+composer-setup.php
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & local env (ne pas versionner de secrets)
+*.log
+.env
+.env.*
